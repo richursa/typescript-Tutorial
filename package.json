@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/richursa/typescript-Tutorial#readme",
   "dependencies": {
-    "eslint": "^5.16.0"
+    "eslint": "^9.26.0"
   }
 }
